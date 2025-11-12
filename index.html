@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My MiniPortfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">My MiniPortfolio</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-overlay" id="navOverlay"></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Floating Shapes - Playful Design Touch -->
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        
+        <div class="hero-content">
+            <h1>Welcome to My World</h1>
+            <p>
+                I'm a creative problem-solver who turns ideas into reality. 
+                When I'm not coding, you'll find me exploring new technologies, 
+                sketching designs, or enjoying a good cup of coffee while 
+                brainstorming the next big project. I believe in the power of 
+                clean code, beautiful design, and meaningful connections.
+            </p>
+            <a href="#projects" class="cta-button">See My Work</a>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-icon">🚀</div>
+                <h3>Web Application</h3>
+                <p>A modern, responsive web application built with cutting-edge technologies. Features include real-time updates, user authentication, and a sleek interface designed for optimal user experience.</p>
+                <a href="#" class="project-button">View More</a>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-icon">🎨</div>
+                <h3>Design Portfolio</h3>
+                <p>An elegant portfolio showcase featuring creative designs and interactive elements. This project demonstrates expertise in UI/UX design principles and modern web aesthetics.</p>
+                <a href="#" class="project-button">View More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Geometric Divider -->
+    <div class="divider"></div>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <p style="text-align: center; color: var(--text-light); font-size: 1.1rem; margin-bottom: 3rem;">
+            Have a question or want to work together? Send me a message!
+        </p>
+        
+        <form id="contactForm" class="contact-form">
+            <div class="form-group">
+                <label for="name">Name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Your full name">
+                <span class="error-message" id="nameError"></span>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="your.email@example.com">
+                <span class="error-message" id="emailError"></span>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message <span class="required">*</span></label>
+                <textarea id="message" name="message" rows="6" placeholder="Tell me about your project or just say hello!"></textarea>
+                <span class="error-message" id="messageError"></span>
+            </div>
+            
+            <button type="submit" class="submit-button">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="#" aria-label="GitHub">🐙</a>
+                <a href="#" aria-label="LinkedIn">💼</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="Email">✉️</a>
+            </div>
+            <div class="footer-text">
+                <p>&copy; <span id="current-year"></span> Aishwarya. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
